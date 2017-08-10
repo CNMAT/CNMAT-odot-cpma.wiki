@@ -13,7 +13,6 @@ Date | Activity | Who
 6p | Wine and cheese social | n/a
 **Monday** | |
 | |
-9a | Drop-in discussion | All participants (optional)
 10a | Intro to ODOT 02 | Lubow 
 12p | Lunch Break | n/a
 1p | Intro to ODOT 02 | Lubow
