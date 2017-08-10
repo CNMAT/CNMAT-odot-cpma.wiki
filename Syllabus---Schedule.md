@@ -4,7 +4,7 @@ Date | Activity | Who
 | |
 **Sunday** | |
 | |
-9a | Early Installation | All participants (optional)
+9a | Early Installation | [optional]
 10a | Introductions | All participants
 10:30a | Intro to ODOT, history | MacCallum
 11:15a | Complete installation of materials | n/a
