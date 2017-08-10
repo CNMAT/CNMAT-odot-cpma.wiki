@@ -1,3 +1,17 @@
+list
+
+aggregation
+
+atom
+
+bundle
+
+function application
+
+function mapping
+
+lambda function
+
 leaf node caching:
 
 sending the smallest possible (to meet optimal conditions of hardware) sized representation of data, then exploding said data out to something more readable/semantically usable.
