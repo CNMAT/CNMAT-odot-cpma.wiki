@@ -1,5 +1,6 @@
 fingerpinger 64-bit / 32-bit compat
-- [download external](http://www.anyma.ch/blogs/research/wp-content/uploads/2015/11/fingerpinger-2015-11-09.zip)
+- [2015 external](http://www.anyma.ch/blogs/research/wp-content/uploads/2015/11/fingerpinger-2015-11-09.zip)
+- [2010 external](http://www.anyma.ch/software/fingerpinger2010-12-30.zip)
 
 lemur downloads
 - [downloads](https://liine.net/en/downloads/lemur)
