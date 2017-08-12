@@ -2,6 +2,8 @@
 
 [data aggregation](https://en.wikipedia.org/wiki/Data_aggregation)
 
+[data binning](https://en.wikipedia.org/wiki/Data_binning)
+
 atom
 
 [OSC bundle](http://opensoundcontrol.org/spec-1_0)
