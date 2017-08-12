@@ -1,3 +1,4 @@
+| Syllabus |
 Date | Activity | Who
 :---| --- | ---
 | |
