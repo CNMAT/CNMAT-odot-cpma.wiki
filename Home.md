@@ -23,7 +23,8 @@ Date | Activity | Who
 10a | Intermediate / Advanced ODOT 01 | Lubow 
 12p | Lunch Break | n/a
 1p | Intermediate / Advanced ODOT 01 | Lubow
-3p | Lab 02 | Lubow
+2p | Lab 02 | Lubow
+4p | Practices | Kulpa
 6p | Break for the night | n/a
 **Wednesday** | |
 | |
