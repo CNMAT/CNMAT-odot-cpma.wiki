@@ -7,7 +7,7 @@ Date | Activity | Who
 9a | Early Installation | [optional]
 10a | Introductions | All
 10:30a | Intro to ODOT, history | MacCallum
-11:15a | Complete installation of materials | All
+11:15a | Complete installation of materials | Lubow
 12p | Lunch break | All
 1p | Intro to ODOT 01, overview | Lubow
 6p | Wine and cheese social | All
