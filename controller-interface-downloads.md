@@ -14,7 +14,3 @@ lemur downloads
 leap motion driver
 - [osx driver](https://warehouse.leapmotion.com/apps/4184/download)
 - [win driver](https://warehouse.leapmotion.com/apps/4544/download)
-
-package manager
-
-jit.mo
