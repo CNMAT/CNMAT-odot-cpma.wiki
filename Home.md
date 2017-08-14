@@ -13,7 +13,7 @@ Date | Activity | Who
 6p | Wine and cheese social | All
 **Monday** | |
 | |
-10a | ODOT object set, ODOT intro review | Lubow 
+10a | ODOT object set, intro review | Lubow 
 12p | Lunch Break | All
 1p | Intermediate ODOT 01 | Lubow
 3p | Lab 02 | Lubow
