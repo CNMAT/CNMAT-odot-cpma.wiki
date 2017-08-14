@@ -6,17 +6,17 @@ Date | Activity | Who
 | |
 9a | Early Installation | [optional]
 10a | Introductions | All
-10:30a | Intro to ODOT, history | MacCallum
+10:30a | Intro to ODOT 01, history | MacCallum
 11:15a | Complete installation of materials | Lubow
 12p | Lunch break | All
-1p | Intro to ODOT 01, review | Lubow
+1p | Intro to ODOT 02, Lab 01 | Lubow
 6p | Wine and cheese social | All
 **Monday** | |
 | |
-10a | Intro to ODOT 02 | Lubow 
+10a | ODOT object set, ODOT intro review | Lubow 
 12p | Lunch Break | All
-1p | Intro to ODOT 02 | Lubow
-3p | Lab 01 | Lubow
+1p | Intermediate ODOT 01 | Lubow
+3p | Lab 02 | Lubow
 6p | Break for the night | n/a
 **Tuesday** | |
 | |
