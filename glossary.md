@@ -1,3 +1,5 @@
+[Event priority in Max](https://cycling74.com/articles/event-priority-in-max-scheduler-vs-queue)
+
 [list](https://en.wikipedia.org/wiki/List_(abstract_data_type))
 
 [data aggregation](https://en.wikipedia.org/wiki/Data_aggregation)
