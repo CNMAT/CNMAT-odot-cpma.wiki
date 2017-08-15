@@ -17,7 +17,7 @@ Date | Activity | Who
 12p | Lunch Break | All
 1p | Intermediate ODOT 01 | Lubow
 3p | Lab 02 - Soundfile playback | Lubow
-5p | Mono to Poly with ODOT | Lubow
+5p | mono to poly~ with ODOT | Lubow
 6p | Break for the night | n/a
 **Tuesday** | |
 | |
