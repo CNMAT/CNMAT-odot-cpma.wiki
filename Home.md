@@ -16,7 +16,7 @@ Date | Activity | Who
 10a | ODOT object set, intro review | Lubow 
 12p | Lunch Break | All
 1p | Intermediate ODOT 01 | Lubow
-3p | Lab 02 | Lubow
+3p | Lab 02 - Soundfile playback | Lubow
 6p | Break for the night | n/a
 **Tuesday** | |
 | |
