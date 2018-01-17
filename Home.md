@@ -3,6 +3,7 @@ Spring 2018<br>
 CNMAT main room, UC Berkeley<br>
 Instructor:  Jeff Lubow, jlubow@berkeley.edu<br>
 Office hours:  Wednesdays 5-6:30p (CNMAT, downstairs)
+
 ---
 
 1/17/18 Week 1:  
