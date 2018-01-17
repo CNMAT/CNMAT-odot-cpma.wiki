@@ -3,7 +3,7 @@ Spring 2018<br>
 CNMAT main room, UC Berkeley<br>
 Instructor:  Jeff Lubow, jlubow@berkeley.edu<br>
 Office hours:  Wednesdays 5-6:30p (CNMAT, downstairs)
-
+---
 
 1/17/18 Week 1:  
 
@@ -98,13 +98,13 @@ Office hours:  Wednesdays 5-6:30p (CNMAT, downstairs)
 5/8/18 Week 15:
 
 * Final project presentations
-
+---
 Key dates:
 
 * Spring break window:  Last opportunity for final project submissions
 * Midterm project due:  Wednesday, Feb. 21st, 2018. 
 * Final project presentations:  Tuesday, May 8th, 2018.
- 
+---
 Grading:
 
 * 20% final project
